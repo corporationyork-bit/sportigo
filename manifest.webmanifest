@@ -1,9 +1,10 @@
 {
+ "id": "https://sportigo-ashen.vercel.app/",
  "name": "SPORTIGO Nutrition — Katalog",
  "short_name": "SPORTIGO",
  "description": "Katalog produk nutrisi olahraga SPORTIGO",
- "start_url": "./",
- "scope": "./",
+ "start_url": "https://sportigo-ashen.vercel.app/",
+ "scope": "https://sportigo-ashen.vercel.app/",
  "display": "standalone",
  "background_color": "#060b14",
  "theme_color": "#060b14",
